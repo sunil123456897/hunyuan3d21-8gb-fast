@@ -1,0 +1,25 @@
+# Minimal clean runtime dependencies for hunyuan3d21-8gb-fast (Python 3.12+, Windows 10/11 & Linux)
+# Zero C++/CUDA source compilation required (no custom_rasterizer, mesh_inpaint_processor, bpy, pymeshlab, basicsr, deepspeed).
+# Install PyTorch CUDA (`torch`, `torchvision`) + `nvdiffrast` wheel matching your GPU first.
+
+diffusers>=0.30.0,<0.35.0
+transformers>=4.46.0,<4.55.0
+accelerate>=1.1.0
+safetensors>=0.4.4
+huggingface_hub>=0.26.0
+einops>=0.8.0
+omegaconf>=2.3.0
+pyyaml>=6.0.2
+numpy>=1.26.0,<3.0
+scipy>=1.14.0
+scikit-image>=0.24.0
+opencv-python-headless>=4.10.0
+Pillow>=10.4.0
+trimesh>=4.4.7
+xatlas>=0.0.9
+fast-simplification>=0.1.7
+timm>=1.0.0
+rembg>=2.0.60
+onnxruntime>=1.19.0
+psutil>=6.0.0
+tqdm>=4.66.5
